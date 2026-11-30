@@ -7,7 +7,7 @@ When you open a single-player world, your companion "joins" without ever appeari
 ## Install
 
 1. Install Forge 1.20.1 (any 47.x build).
-2. Drop `unseencompanion-1.0.0.jar` into `mods/`.
+2. Download [`download/unseencompanion-1.0.0.jar`](download/unseencompanion-1.0.0.jar) (use the "Download raw file" button on that page) and drop it into `mods/`.
 3. Launch once, then open `config/unseencompanion-common.toml` and set `api.apiKey` to your OpenAI key. You can instead leave it empty and set the `OPENAI_API_KEY` environment variable.
 4. Open a single-player world and say something in chat.
 
